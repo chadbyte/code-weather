@@ -1,0 +1,85 @@
+{
+  "name": "code-weather",
+  "displayName": "Code Weather (React)",
+  "description": "Visualizes cognitive load in React components. Measures what matters to humans, not just machines.",
+  "version": "1.0.0",
+  "publisher": "ChadByte",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChadByte/code-weather"
+  },
+  "homepage": "https://github.com/ChadByte/code-weather/blob/main/README.md",
+  "bugs": {
+    "url": "https://github.com/ChadByte/code-weather/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Visualization",
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "react",
+    "complexity",
+    "cognitive load",
+    "visualization",
+    "refactoring",
+    "clean code",
+    "bad code",
+    "maintenance"
+  ],
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "code-weather.showReport",
+        "title": "Code Weather: Show Report"
+      },
+      {
+        "command": "code-weather.refreshAnalysis",
+        "title": "Code Weather: Refresh Analysis"
+      },
+      {
+        "command": "code-weather.showWorstComponents",
+        "title": "Code Weather: Show Worst Components"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "code-weather.showReport",
+          "when": "true"
+        },
+        {
+          "command": "code-weather.refreshAnalysis",
+          "when": "true"
+        },
+        {
+          "command": "code-weather.showWorstComponents",
+          "when": "true"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^18.x",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3",
+    "@vscode/vsce": "^2.22.0"
+  }
+}

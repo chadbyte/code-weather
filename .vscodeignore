@@ -1,0 +1,39 @@
+# Source files
+src/**
+tsconfig.json
+.eslintrc.json
+vsc-extension-quickstart.md
+
+# Build artifacts
+**/*.map
+*.vsix
+
+# Development files
+.vscode/**
+.vscode-test/**
+node_modules/**
+
+# Git files
+.git/**
+.gitignore
+.gitattributes
+
+# Documentation and meta files (keep README, LICENSE, CHANGELOG)
+.editorconfig
+.prettierrc
+.prettierignore
+
+# Test files
+test/**
+**/*.test.ts
+**/*.spec.ts
+
+# CI/CD
+.github/**
+.gitlab-ci.yml
+azure-pipelines.yml
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db

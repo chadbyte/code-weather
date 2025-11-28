@@ -1,0 +1,33 @@
+# Compiled output
+out/
+dist/
+*.js
+*.js.map
+
+# Keep important JS files (none in this project)
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.vsix
+
+# IDE
+.vscode-test/
+.vscode/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
